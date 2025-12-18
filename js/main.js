@@ -134,6 +134,40 @@ function initImagePlaceholders() {
     // Check project images
     const projectImages = document.querySelectorAll('.project-image');
     projectImages.forEach(img => {
+        // Check if image source exists and is valid
+        const checkImage = () => {
+            if (!img.src || img.src.includes('screenshot.jpg') || img.src.includes('hour-of-code.jpg')) {
+                // Invalid or placeholder src, show default placeholder
+                img.style.display = 'none';
+                const placeholder = img.nextElementSibling;
+                if (placeholder && placeholder.classList.contains('project-placeholder')) {
+                    placeholder.style.display = 'flex';
+                }
+                return;
+            }
+            
+            // Try to load the image
+            const testImg = new Image();
+            testImg.onload = function() {
+                // Image exists and loaded successfully
+                img.style.display = 'block';
+                const placeholder = img.nextElementSibling;
+                if (placeholder && placeholder.classList.contains('project-placeholder')) {
+                    placeholder.style.display = 'none';
+                }
+            };
+            testImg.onerror = function() {
+                // Image failed to load, show default placeholder
+                img.style.display = 'none';
+                const placeholder = img.nextElementSibling;
+                if (placeholder && placeholder.classList.contains('project-placeholder')) {
+                    placeholder.style.display = 'flex';
+                }
+            };
+            testImg.src = img.src;
+        };
+        
+        // Also handle direct error events
         img.addEventListener('error', function() {
             this.style.display = 'none';
             const placeholder = this.nextElementSibling;
@@ -151,15 +185,8 @@ function initImagePlaceholders() {
             }
         });
         
-        // Check if image source is valid
-        if (img.src && !img.src.includes('screenshot.jpg') && img.complete) {
-            // Image already loaded
-            img.style.display = 'block';
-            const placeholder = img.nextElementSibling;
-            if (placeholder && placeholder.classList.contains('project-placeholder')) {
-                placeholder.style.display = 'none';
-            }
-        }
+        // Initial check
+        checkImage();
     });
 }
 
