@@ -111,11 +111,24 @@ function initImagePlaceholders() {
     const profilePhoto = document.getElementById('profilePhoto');
     const profilePlaceholder = document.getElementById('profilePlaceholder');
     
-    if (profilePhoto && !profilePhoto.src.includes('profile-photo.jpg')) {
-        // If image doesn't exist, show placeholder
-        if (profilePlaceholder) {
-            profilePlaceholder.style.display = 'flex';
-        }
+    if (profilePhoto) {
+        // Try to load the image
+        const img = new Image();
+        img.onload = function() {
+            // Image loaded successfully
+            profilePhoto.style.display = 'block';
+            if (profilePlaceholder) {
+                profilePlaceholder.style.display = 'none';
+            }
+        };
+        img.onerror = function() {
+            // Image failed to load, show placeholder
+            profilePhoto.style.display = 'none';
+            if (profilePlaceholder) {
+                profilePlaceholder.style.display = 'flex';
+            }
+        };
+        img.src = profilePhoto.src;
     }
     
     // Check project images
@@ -129,12 +142,22 @@ function initImagePlaceholders() {
             }
         });
         
-        // If src is empty or placeholder, show placeholder div
-        if (!img.src || img.src.includes('screenshot.jpg')) {
-            img.style.display = 'none';
+        img.addEventListener('load', function() {
+            // Image loaded successfully
+            this.style.display = 'block';
+            const placeholder = this.nextElementSibling;
+            if (placeholder && placeholder.classList.contains('project-placeholder')) {
+                placeholder.style.display = 'none';
+            }
+        });
+        
+        // Check if image source is valid
+        if (img.src && !img.src.includes('screenshot.jpg') && img.complete) {
+            // Image already loaded
+            img.style.display = 'block';
             const placeholder = img.nextElementSibling;
             if (placeholder && placeholder.classList.contains('project-placeholder')) {
-                placeholder.style.display = 'flex';
+                placeholder.style.display = 'none';
             }
         }
     });

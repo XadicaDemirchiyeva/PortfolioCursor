@@ -101,11 +101,14 @@
     .hero-content {
         grid-template-columns: 1fr;
         gap: var(--spacing-lg);
+        justify-items: center;
+        text-align: center;
     }
     
     .profile-image-wrapper {
         width: 200px;
         height: 200px;
+        margin: 0 auto;
     }
     
     .profile-placeholder {
