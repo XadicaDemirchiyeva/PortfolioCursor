@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio Website">
+    <title>Your Name - Portfolio</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Font Awesome for icons (or you can use your own icon set) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">Portfolio</a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content fade-in">
+                    <div class="profile-image-wrapper">
+                        <img src="assets/images/profile-photo.jpg" alt="Profile Photo" class="profile-photo" id="profilePhoto">
+                        <div class="profile-placeholder" id="profilePlaceholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="hero-text">
+                        <h1>Your Name</h1>
+                        <p class="hero-subtitle">Web Developer | Programmer | Creative Thinker</p>
+                        <p class="hero-description">
+                            Welcome to my portfolio! I'm a passionate developer with a love for creating 
+                            innovative web solutions. This website showcases my journey, projects, and 
+                            the skills I've developed along the way. Explore my work and feel free to 
+                            reach out if you'd like to collaborate!
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">View Projects</a>
+                            <a href="#about" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title fade-in">About Me</h2>
+                <div class="about-content fade-in">
+                    <div class="about-text">
+                        <h3>Background</h3>
+                        <p>
+                            I'm a dedicated developer with a strong foundation in web technologies. 
+                            My journey in programming started with a curiosity about how websites work, 
+                            and it has evolved into a passion for creating user-friendly, responsive, 
+                            and efficient web applications.
+                        </p>
+                        
+                        <h3>Qualifications</h3>
+                        <ul class="qualifications-list">
+                            <li><i class="fas fa-check-circle"></i> Bachelor's Degree in Computer Science (or relevant field)</li>
+                            <li><i class="fas fa-check-circle"></i> Web Development Certification</li>
+                            <li><i class="fas fa-check-circle"></i> Proficient in HTML, CSS, JavaScript</li>
+                            <li><i class="fas fa-check-circle"></i> Experience with modern frameworks and tools</li>
+                        </ul>
+                        
+                        <h3>Activities & Interests</h3>
+                        <p>
+                            Beyond coding, I'm actively involved in various activities that enhance my skills:
+                        </p>
+                        <ul class="activities-list">
+                            <li><i class="fas fa-code"></i> Participating in coding challenges and hackathons</li>
+                            <li><i class="fas fa-users"></i> Contributing to open-source projects</li>
+                            <li><i class="fas fa-book"></i> Continuous learning through online courses and tutorials</li>
+                            <li><i class="fas fa-laptop-code"></i> Building personal projects to explore new technologies</li>
+                            <li><i class="fas fa-graduation-cap"></i> Teaching and mentoring others in programming</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title fade-in">My Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card card fade-in">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/project1-screenshot.jpg" alt="Project 1 Screenshot" class="project-image" id="project1Image">
+                            <div class="project-placeholder" id="project1Placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Project 1</h3>
+                            <p class="project-description">
+                                This is my first major project. It demonstrates my skills in web development 
+                                and showcases a complete application with modern design principles. The project 
+                                includes responsive design, interactive features, and clean code architecture.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="#" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 - Hour of Code -->
+                    <article class="project-card card fade-in">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/project2-hour-of-code.jpg" alt="Hour of Code Project Screenshot" class="project-image" id="project2Image">
+                            <div class="project-placeholder" id="project2Placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Hour of Code Project</h3>
+                            <p class="project-description">
+                                This project was created as part of the Hour of Code initiative. It's an 
+                                educational web application designed to teach programming concepts in an 
+                                interactive and engaging way. The project features gamified learning 
+                                elements and step-by-step tutorials.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="#" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume-section">
+            <div class="container">
+                <h2 class="section-title fade-in">Resume</h2>
+                <div class="resume-content fade-in">
+                    <div class="resume-card card">
+                        <h3>Download My Resume</h3>
+                        <p>Get a detailed overview of my experience, skills, and qualifications.</p>
+                        <a href="assets/resume.pdf" class="btn btn-primary" download>
+                            <i class="fas fa-download"></i> Download PDF
+                        </a>
+                    </div>
+                    
+                    <div class="resume-preview">
+                        <h3>Quick Overview</h3>
+                        <div class="resume-details">
+                            <div class="resume-item">
+                                <h4><i class="fas fa-briefcase"></i> Experience</h4>
+                                <ul>
+                                    <li>Web Developer - Company Name (2022 - Present)</li>
+                                    <li>Junior Developer - Previous Company (2020 - 2022)</li>
+                                </ul>
+                            </div>
+                            <div class="resume-item">
+                                <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+                                <ul>
+                                    <li>Bachelor's in Computer Science - University Name (2016 - 2020)</li>
+                                    <li>Web Development Bootcamp - Institution Name (2020)</li>
+                                </ul>
+                            </div>
+                            <div class="resume-item">
+                                <h4><i class="fas fa-tools"></i> Skills</h4>
+                                <div class="skills-grid">
+                                    <span class="skill-item">HTML5</span>
+                                    <span class="skill-item">CSS3</span>
+                                    <span class="skill-item">JavaScript</span>
+                                    <span class="skill-item">React</span>
+                                    <span class="skill-item">Node.js</span>
+                                    <span class="skill-item">Git</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Your Name. All rights reserved.</p>
+                    <p class="footer-note">Built with HTML, CSS, and JavaScript</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" 
+                       class="social-link" aria-label="GitHub Profile">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.codecademy.com/profiles/yourusername" target="_blank" rel="noopener noreferrer" 
+                       class="social-link" aria-label="Codecademy Profile">
+                        <i class="fas fa-code"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" 
+                       class="social-link" aria-label="LinkedIn Profile">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+                <div class="repository-link">
+                    <a href="https://github.com/yourusername/portfolio-website" target="_blank" rel="noopener noreferrer" 
+                       class="repo-link">
+                        <i class="fab fa-github"></i> View Source Code on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
